@@ -5,7 +5,7 @@
 
 <!-- Typing animation -->
 <div align="center">
-  <a href="https://github.com/kzvqor">
+  <a href="https://github.com/bleakon">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=560&lines=QA+Tester+and+Developer;Python+%7C+Playwright+%7C+Postman;Breaking+things+to+make+them+better+%F0%9F%90%9B;Always+learning%2C+always+testing+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </div>
@@ -13,12 +13,12 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=kzvqor&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=bleakon&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views" />
 </div>
 
 ---
 
-![Snake animation](https://raw.githubusercontent.com/kzvqor/kzvqor/output/github-contribution-grid-snake.svg) 
+![Snake animation](https://raw.githubusercontent.com/bleakon/bleakon/output/github-contribution-grid-snake.svg) 
 
 ---
 
@@ -35,9 +35,9 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-kzvqor.github.io-f3ebdd?style=for-the-badge&logo=githubpages&logoColor=black)](https://kzvqor.github.io/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/loli_lomik)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@lomi__lomi__kik)
+[![Website](https://img.shields.io/badge/Website-bleakon.github.io-f3ebdd?style=for-the-badge&logo=githubpages&logoColor=black)](https://bleakon.github.io/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/bleakon)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@bleakon_on)
 [![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/kapysta_killer/)
 
 </div>
@@ -62,12 +62,12 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kzvqor&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kzvqor&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bleakon&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bleakon&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=kzvqor&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=bleakon&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
 </div>
 
 ---
