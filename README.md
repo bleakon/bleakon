@@ -35,7 +35,7 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-bleakon.github.io-f3ebdd?style=for-the-badge&logo=githubpages&logoColor=black)](https://bleakon.ptklopor.fr)
+[![Website](https://img.shields.io/badge/Website-bleakon.ptklopor.fr-f3ebdd?style=for-the-badge&logo=githubpages&logoColor=black)](https://bleakon.ptklopor.fr)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/bleakon)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@bleakon_on)
 [![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/kapysta_killer/)
